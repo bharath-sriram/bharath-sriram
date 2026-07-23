@@ -28,3 +28,8 @@ A student stepping into the world of Computer Science, learning low-level fundam
 
 ### 🧩 LeetCode Stats
 ![Bharath's LeetCode Stats](https://leetcard.jacoblin.cool/bharath-sriram?theme=nord&font=baloo_2&ext=heatmap)
+
+---
+
+### 📈 Contribution Activity
+![Bharath's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=bharath-sriram&theme=dracula&hide_border=true&area=true)
