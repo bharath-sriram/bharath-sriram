@@ -23,3 +23,8 @@ A student stepping into the world of Computer Science, learning low-level fundam
 ![Bharath's GitHub Stats](https://github-stats-extended.vercel.app/api?username=bharath-sriram&show_icons=true&theme=tokyonight&hide_border=true)
 
 ![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=bharath-sriram&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+### 🧩 LeetCode Stats
+![Bharath's LeetCode Stats](https://leetcard.jacoblin.cool/bharath-sriram?theme=nord&font=baloo_2&ext=heatmap)
