@@ -32,4 +32,4 @@ A student stepping into the world of Computer Science, learning low-level fundam
 ---
 
 ### 📈 Contribution Activity
-![Bharath's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=bharath-sriram&theme=dracula&hide_border=true&area=true)
+![Bharath's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=bharath-sriram&theme=dracula&hide_border=true&area=true&line=00d2ff&point=00d2ff)
