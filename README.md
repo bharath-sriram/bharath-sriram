@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there, I'm Bharath! 👋
 
-<!--
-**bharath-sriram/bharath-sriram** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A student stepping into the world of Computer Science, learning low-level fundamentals and building software brick by brick.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I'm Up To
+- 🎓 **Focus:** Computer Science, Data Structures & Algorithms
+- 💻 **Currently Learning:** C, C++, and Python
+- 🎯 **Goals:** Master low-level memory management & build cool projects
+
+---
+
+### 🛠️ Languages & Tools
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+### 📊 GitHub Stats
+![Bharath's GitHub Stats](https://github-readme-stats.vercel.app/api?username=bharath-sriram&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bharath-sriram&layout=compact&theme=tokyonight&hide_border=true)
