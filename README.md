@@ -20,6 +20,6 @@ A student stepping into the world of Computer Science, learning low-level fundam
 ---
 
 ### 📊 GitHub Stats
-![Bharath's GitHub Stats](https://github-readme-stats.vercel.app/api?username=bharath-sriram&show_icons=true&theme=tokyonight&hide_border=true)
+![Bharath's GitHub Stats](https://github-stats-extended.vercel.app/api?username=bharath-sriram&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bharath-sriram&layout=compact&theme=tokyonight&hide_border=true)
+![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=bharath-sriram&layout=compact&theme=tokyonight&hide_border=true)
