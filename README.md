@@ -6,7 +6,7 @@ A student stepping into the world of Computer Science, learning low-level fundam
 
 ### 🚀 What I'm Up To
 - 🎓 **Focus:** Computer Science, Data Structures & Algorithms
-- 💻 **Currently Learning:** C, C++, and Python
+- 💻 **Currently Learning:** C, C++, Java and Python
 - 🎯 **Goals:** Master low-level memory management & build cool projects
 
 ---
