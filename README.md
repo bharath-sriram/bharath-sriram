@@ -1,13 +1,13 @@
 # Hi there, I'm Bharath! 👋
 
-A student stepping into the world of Computer Science, learning low-level fundamentals and building software brick by brick.
+I'm an undergraduate student pursuing a dual-degree path in Computer Science and Engineering (B.E.) at Velammal Institute of Technology, alongside the BS in Data Science & Applications at IIT Madras.
 
 ---
 
 ### 🚀 What I'm Up To
-- 🎓 **Focus:** Computer Science, Data Structures & Algorithms
-- 💻 **Currently Learning:** C, C++, Java and Python
-- 🎯 **Goals:** Master low-level memory management & build cool projects
+- 🎓 **Focus:** Data Structures & Algorithms (DSA), Data Science, and Software Development.
+- 💻 **Tech Stack:** Building projects in Python, learning C through college coursework, with foundational exposure to C++ and Java.
+- 🎯 **Problem Solving:** Consistently practicing algorithmic thinking on LeetCode.
 
 ---
 
